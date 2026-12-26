@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4b1027">
+<title>Para Angie Dayana</title>
+<style>
+:root{--wine:#4b1027;--wine2:#6b1d3b;--rose:#e8b8c6;--cream:#fff7f0;--gold:#d9b477}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--wine);color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px 18px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 20%,#87344e 0,#58172f 42%,#2d0919 100%)}
+.hero:before,.hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #d9b47755;border-radius:50%;filter:blur(.2px)}
+.hero:before{top:-130px;left:-120px}.hero:after{bottom:-150px;right:-100px}
+.lily{position:absolute;width:120px;opacity:.8;filter:drop-shadow(0 8px 14px #16040c88)}
+.lily.one{top:4%;left:2%;transform:rotate(-22deg)}.lily.two{right:0;bottom:7%;transform:rotate(24deg) scale(.8)}
+.wrap{width:min(100%,680px);position:relative;z-index:1}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif}
+h1{font-weight:400;font-size:clamp(42px,10vw,76px);line-height:1.02;margin:16px 0;color:#fff2e9}
+h1 span{display:block;font-style:italic;color:#f0c8d2}
+.sub{font-size:17px;color:#f4dfe4;letter-spacing:.04em}
+.photo-frame{width:min(68vw,290px);aspect-ratio:4/5;margin:28px auto 22px;padding:8px;border:1px solid var(--gold);border-radius:160px 160px 18px 18px;background:#ffffff12;box-shadow:0 18px 55px #16040c88}
+.photo-frame img{width:100%;height:100%;object-fit:cover;object-position:center 35%;border-radius:155px 155px 12px 12px}
+.btn{display:inline-block;margin-top:15px;padding:13px 25px;border:1px solid var(--gold);border-radius:99px;color:#fff4e9;text-decoration:none;letter-spacing:.08em;font:12px Arial,sans-serif;text-transform:uppercase;background:#ffffff0b}
+section{padding:76px 20px;text-align:center;background:var(--cream);color:var(--wine)}
+section.dark{background:#3b0c20;color:var(--cream)}
+h2{font-weight:400;font-size:clamp(30px,7vw,44px);margin:0 0 12px}
+.kicker{color:#a96b78;text-transform:uppercase;letter-spacing:.2em;font:10px Arial,sans-serif}
+.rule{width:58px;height:1px;background:var(--gold);margin:22px auto}
+.copy{max-width:560px;margin:0 auto;color:inherit;font-size:18px;line-height:1.8}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;max-width:620px;margin:30px auto 0}
+.card{border:1px solid #d9b47788;border-radius:14px;padding:24px 12px;background:#ffffff08;min-height:125px;display:grid;place-items:center}
+.card b{font-weight:400;font-size:19px}.card small{font:11px Arial,sans-serif;letter-spacing:.08em;color:#d9b477;margin-top:8px}
+.gallery-note{font:13px Arial,sans-serif;opacity:.75;margin-top:20px}
+footer{text-align:center;padding:34px 15px;color:#e8c5ce;background:#260715;font:12px Arial,sans-serif;letter-spacing:.12em}
+@media(min-width:650px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.lily{width:170px}}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+<svg class="lily one" viewBox="0 0 140 140" aria-hidden="true"><g fill="#f4dce1" stroke="#d9b477" stroke-width="1.2"><ellipse cx="70" cy="42" rx="16" ry="43"/><ellipse cx="70" cy="42" rx="16" ry="43" transform="rotate(60 70 70)"/><ellipse cx="70" cy="42" rx="16" ry="43" transform="rotate(120 70 70)"/></g><circle cx="70" cy="70" r="8" fill="#d9b477"/><path d="M70 78Q66 102 82 133" fill="none" stroke="#d9b477" stroke-width="2"/></svg>
+<svg class="lily two" viewBox="0 0 140 140" aria-hidden="true"><g fill="#f4dce1" stroke="#d9b477" stroke-width="1.2"><ellipse cx="70" cy="42" rx="16" ry="43"/><ellipse cx="70" cy="42" rx="16" ry="43" transform="rotate(60 70 70)"/><ellipse cx="70" cy="42" rx="16" ry="43" transform="rotate(120 70 70)"/></g><circle cx="70" cy="70" r="8" fill="#d9b477"/><path d="M70 78Q66 102 82 133" fill="none" stroke="#d9b477" stroke-width="2"/></svg>
+<div class="wrap">
+<div class="eyebrow">31 · 12 · Un día para celebrar</div>
+<h1>Angie <span>Dayana</span></h1>
+<div class="sub">Un pequeño universo hecho para ti</div>
+<div class="photo-frame"><img src="angie.jpg" alt="Fotografía de Angie Dayana"></div>
+<a class="btn" href="#sorpresa">Abrir mi sorpresa</a>
+</div>
+</header>
+<section id="sorpresa">
+<div class="kicker">Con cariño, para ti</div><h2>Un detalle especial</h2><div class="rule"></div>
+<p class="copy">Aquí puedes escribir tus propias palabras para Angie. Cambia este texto por tu dedicatoria, una anécdota o algo que quieras que ella recuerde.</p>
+</section>
+<section class="dark">
+<div class="kicker">Pequeños recuerdos</div><h2>Nuestros momentos</h2><div class="rule"></div>
+<div class="cards">
+<div class="card"><div><b>Un recuerdo</b><br><small>ESCRIBE AQUÍ</small></div></div>
+<div class="card"><div><b>Una razón</b><br><small>ESCRIBE AQUÍ</small></div></div>
+<div class="card"><div><b>Un deseo</b><br><small>ESCRIBE AQUÍ</small></div></div>
+</div>
+<p class="gallery-note">Puedes reemplazar estos espacios con tus propias frases o recuerdos.</p>
+</section>
+<footer>HECHO CON CARIÑO · PARA ANGIE DAYANA</footer>
+</main>
+</body>
+</html>
